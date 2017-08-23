@@ -17,6 +17,7 @@ helps:
 > mysqld.exe --verbose --help
 
 usage:
+
 mysql> show databases;
 mysql> create database db_name;
 mysql> use db_name;
