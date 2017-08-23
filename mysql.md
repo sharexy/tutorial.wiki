@@ -15,3 +15,16 @@ steps:
 
 helps:
 > mysqld.exe --verbose --help
+
+usage:
+mysql> show databases;
+mysql> create database db_name;
+mysql> use db_name;
+
+mysql> create table tb_employee
+    -> (
+    -> id int not null auto_increment key,
+    -> lastname varchar(50) not null,
+    -> firstname varchar(50) not null
+    -> );
+Query OK, 0 rows affected (0.04 sec)
