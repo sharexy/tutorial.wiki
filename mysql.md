@@ -9,7 +9,7 @@ OS: windows
 steps:
 1. download community zip file  
 2. extract the zip file   
-3. initialize the data folder  
+3. initialize the data folder, note: --initialize-insecure to get the root password as null, change the password: set password for root@localhost=password('123456');
 4. start the server in command line: mysqld.exe --console --skip-grant-tables  
 5. start the client in another command window: mysql.exe  
 
