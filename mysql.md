@@ -28,3 +28,4 @@ mysql> create table tb_employee
   );
 
 
+[Download Connector/J](https://dev.mysql.com/downloads/connector/j/)
